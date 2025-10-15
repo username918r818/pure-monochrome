@@ -1,0 +1,39 @@
+{
+  "name": "pure-monochrome",
+  "displayName": "Pure Monochrome",
+  "description": "Monochrome dark theme for VS Code.",
+  "version": "0.0.1",
+  "publisher": "username918r818",
+  "license": "MIT",
+  "icon": "icon.png",
+  "keywords": [
+    "black",
+    "black-and-white",
+    "dark",
+    "minimal",
+    "mono",
+    "monochrome"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username918r818/pure-monochrome.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username918r818/pure-monochrome/issues"
+  },
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Pure Monochrome",
+        "uiTheme": "vs-dark",
+        "path": "./themes/theme.json"
+      }
+    ]
+  }
+}
